@@ -1,0 +1,16 @@
+{
+  "watchlist": ["SOL-USD", "LINK-USD", "AVAX-USD", "ADA-USD", "XRP-USD", "DOGE-USD", "SUI-USD", "LTC-USD", "BCH-USD", "DOT-USD", "UNI-USD", "AAVE-USD", "NEAR-USD", "ARB-USD", "OP-USD"],
+  "factors": ["BTC-USD", "ETH-USD"],
+  "paper_capital": 1000, "allocation_fraction": 0.20,
+  "taker_fee": 0.009, "extra_slippage_bps_per_side": 10,
+  "bar_seconds": 300, "history_bars": 288, "shock_bars": 6,
+  "entry_z": -2.0, "min_residual_drop": 0.025, "volume_ratio": 1.5,
+  "min_quote_volume_24h": 500000, "max_btc_shock_loss": 0.025,
+  "recovery_fraction": 0.75, "min_net_target": 0.005,
+  "near_band_bps": 15, "outer_band_bps": 30, "max_spread_bps": 20,
+  "min_near_depth_usd": 1000, "min_imbalance": 0.15,
+  "book_samples": 3, "book_interval_seconds": 5, "max_book_age_seconds": 8,
+  "max_scan_age_seconds": 120, "max_entry_drift_bps": 35,
+  "stop_loss": 0.035, "max_hold_minutes": 240, "monitor_seconds": 15,
+  "cooldown_minutes": 60, "max_candidates": 3
+}
